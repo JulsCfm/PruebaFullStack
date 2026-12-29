@@ -1,0 +1,26 @@
+
+# .NET
+**/bin/
+**/obj/
+.vs/
+
+# Angular / Node
+**/node_modules/
+**/dist/
+**/.angular/
+
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.Development.json
+
+# Temporales
+*.log
+*.tmp
+*.bak
+
+# IDE
+.vscode/
+.idea/

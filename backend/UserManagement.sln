@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserManagement.Infrastructu
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserManagement.API", "UserManagement.API\UserManagement.API.csproj", "{1FCD4570-5134-4691-A218-C46D41558465}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserManagement.Tests", "..\tests\UserManagement.Tests\UserManagement.Tests.csproj", "{FA42C95F-B0C2-4788-8BA8-59BFBAB283EB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -36,5 +38,9 @@ Global
 		{1FCD4570-5134-4691-A218-C46D41558465}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1FCD4570-5134-4691-A218-C46D41558465}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1FCD4570-5134-4691-A218-C46D41558465}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA42C95F-B0C2-4788-8BA8-59BFBAB283EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA42C95F-B0C2-4788-8BA8-59BFBAB283EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA42C95F-B0C2-4788-8BA8-59BFBAB283EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA42C95F-B0C2-4788-8BA8-59BFBAB283EB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

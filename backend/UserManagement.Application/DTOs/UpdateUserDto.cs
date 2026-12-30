@@ -1,0 +1,24 @@
+
+using System.ComponentModel.DataAnnotations;
+
+namespace UserManagement.Application.DTOs;
+
+public class UpdateUserDto
+{
+    [Required(ErrorMessage = "El nombre es obligatorio.")]
+    [StringLength(100, ErrorMessage = "El nombre no puede superar los 100 caracteres.")]
+    public string FirstName { get; set; } = string.Empty;
+
+    [Required(ErrorMessage = "Los apellidos son obligatorios.")]
+    [StringLength(100, ErrorMessage = "Los apellidos no pueden superar los 100 caracteres.")]
+    public string LastName { get; set; } = string.Empty;
+
+    [Required(ErrorMessage = "El correo electrónico es obligatorio.")]
+    [EmailAddress(ErrorMessage = "El correo electrónico no tiene un formato válido.")]
+    [StringLength(254, ErrorMessage = "El correo no puede superar los 254 caracteres.")]
+    public string Email { get; set; } = string.Empty;
+
+    [Required(ErrorMessage = "El rol es obligatorio.")]
+    [Range(1, 3, ErrorMessage = "El rol debe ser 1 (SuperAdmin), 2 (Admin) o 3 (Viewer).")]
+    public byte RoleId { get; set; }
+}

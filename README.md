@@ -10,7 +10,7 @@ Sistema de gestión de usuarios desarrollado como prueba técnica Full Stack, co
 - Entity Framework Core
 - SQL Server
 - JWT Authentication
-- BCrypt/PasswordHasher mediante el servicio de hashing de ASP.NET Core
+- ASP.NET Core Identity PasswordHasher para el hashing de contraseñas
 - xUnit
 
 ### Frontend
@@ -94,10 +94,12 @@ Roles iniciales:
 
 ## 7. Configuración del backend
 
-Abrir una terminal en la raíz del proyecto y configurar las variables de entorno necesarias:
+Configurar las siguientes variables de entorno:
 
 - `ConnectionStrings__DefaultConnection`
 - `Jwt__Key`
+- `Jwt__Issuer`
+- `Jwt__Audience`
 - `InitialAdmin__Email`
 - `InitialAdmin__Password`
 

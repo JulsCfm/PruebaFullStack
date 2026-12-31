@@ -30,7 +30,7 @@ interface LoginResponse {
 })
 export class App implements OnInit {
 
-  private readonly apiUrl = 'http://localhost:5183/api';
+  private readonly apiUrl = 'http://localhost:5184/api';
 
   email = '';
   password = '';
